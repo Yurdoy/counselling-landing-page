@@ -121,6 +121,10 @@ form {
   max-width: 450px;
 }
 
+.success-message {
+  color: var(--color-primary);
+}
+
 /* =================
     Form
    ================= */
@@ -156,6 +160,7 @@ select:focus-visible {
 }
 
 .btn-primary {
+  border: none;
   color: white;
   background-color: var(--color-primary);
   margin-top: 1em;
@@ -164,7 +169,6 @@ select:focus-visible {
 .btn-primary:hover,
 .btn-primary:focus-visible {
   background-color: var(--color-primary-dark);
-  border-color: var(--color-primary);
 }
 
 /* =================
