@@ -152,6 +152,7 @@ select:focus-visible {
 }
 
 .btn {
+  border: none;
   text-transform: uppercase;
   font-weight: 900;
   letter-spacing: 1px;
@@ -160,7 +161,6 @@ select:focus-visible {
 }
 
 .btn-primary {
-  border: none;
   color: white;
   background-color: var(--color-primary);
   margin-top: 1em;

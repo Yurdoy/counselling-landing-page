@@ -7,5 +7,4 @@ form.addEventListener("submit", function (e) {
   form.hidden = true;
   successMessage.textContent = `Thank you, ${userName}! I'll get back to you soon.`;
   successMessage.hidden = false;
-  successMessage.trim();
 });
